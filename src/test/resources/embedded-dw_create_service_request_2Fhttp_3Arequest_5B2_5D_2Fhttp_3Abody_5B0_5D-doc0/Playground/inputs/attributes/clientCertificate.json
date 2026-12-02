@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 81,
+  "criticalExtensionOIDs": [
+    "libero",
+    "pretium"
+  ],
+  "extendedKeyUsage": [
+    "erat",
+    "mi",
+    "a"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "ac"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Alia",
+      "type": 73
+    }
+  ],
+  "issuerDN": {
+    "commonName": "dui",
+    "name": "Craig"
+  },
+  "issuerUniqueID": [
+    true,
+    true,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Abe"
+  },
+  "keyUsage": [
+    false,
+    false
+  ],
+  "name": "Carlos",
+  "nonCriticalExtensionOIDs": [
+    "felis",
+    "semper",
+    "tincidunt"
+  ],
+  "notAfter": "2022-04-09",
+  "notBefore": "2024-06-08",
+  "publicKey": {
+    "algorithm": "venenatis",
+    "modulus": 24,
+    "params": 8,
+    "publicKey": "nunc"
+  },
+  "serialNumber": 16,
+  "serialNumberObject": {
+    "serialNumber": 50
+  },
+  "sigAlgName": "erat",
+  "sigAlgOID": "dui",
+  "subjectAlternativeNames": [
+    {
+      "name": "Caleb",
+      "type": 17
+    }
+  ],
+  "subjectDN": {
+    "commonName": "ipsum",
+    "name": "Aleshia"
+  },
+  "subjectX500Principal": {
+    "name": "Adelle"
+  },
+  "type": "vitae",
+  "version": 11
+}

@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 57,
+  "criticalExtensionOIDs": [
+    "lorem",
+    "pretium",
+    "ut"
+  ],
+  "extendedKeyUsage": [
+    "sit",
+    "eros",
+    "sodales"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "Fusce"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Bryant",
+      "type": 45
+    }
+  ],
+  "issuerDN": {
+    "commonName": "eros",
+    "name": "Dan"
+  },
+  "issuerUniqueID": [
+    true,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Alia"
+  },
+  "keyUsage": [
+    true,
+    false
+  ],
+  "name": "Aaron",
+  "nonCriticalExtensionOIDs": [
+    "convallis",
+    "elit"
+  ],
+  "notAfter": "2024-09-02",
+  "notBefore": "2023-12-31",
+  "publicKey": {
+    "algorithm": "felis",
+    "modulus": 2,
+    "params": 31,
+    "publicKey": "Pellentesque"
+  },
+  "serialNumber": 72,
+  "serialNumberObject": {
+    "serialNumber": 78
+  },
+  "sigAlgName": "sodales",
+  "sigAlgOID": "erat",
+  "subjectAlternativeNames": [
+    {
+      "name": "Chong",
+      "type": 4
+    }
+  ],
+  "subjectDN": {
+    "commonName": "molestie",
+    "name": "Alva"
+  },
+  "subjectX500Principal": {
+    "name": "Agatha"
+  },
+  "type": "consectetur",
+  "version": 0
+}

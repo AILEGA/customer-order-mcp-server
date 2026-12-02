@@ -1,0 +1,76 @@
+{
+  "basicConstraints": 23,
+  "criticalExtensionOIDs": [
+    "ac",
+    "ut",
+    "Aliquam"
+  ],
+  "extendedKeyUsage": [
+    "ut",
+    "amet",
+    "ipsum"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "sodales"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Cameron",
+      "type": 71
+    }
+  ],
+  "issuerDN": {
+    "commonName": "venenatis",
+    "name": "Alison"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Alonso"
+  },
+  "keyUsage": [
+    false,
+    false,
+    false
+  ],
+  "name": "Bryan",
+  "nonCriticalExtensionOIDs": [
+    "consectetur",
+    "Lorem",
+    "libero"
+  ],
+  "notAfter": "2024-09-01",
+  "notBefore": "2024-10-04",
+  "publicKey": {
+    "algorithm": "sed",
+    "modulus": 20,
+    "params": 13,
+    "publicKey": "eros"
+  },
+  "serialNumber": 72,
+  "serialNumberObject": {
+    "serialNumber": 75
+  },
+  "sigAlgName": "Nam",
+  "sigAlgOID": "Aliquam",
+  "subjectAlternativeNames": [
+    {
+      "name": "Casey",
+      "type": 60
+    }
+  ],
+  "subjectDN": {
+    "commonName": "libero",
+    "name": "Bryan"
+  },
+  "subjectX500Principal": {
+    "name": "Adrianna"
+  },
+  "type": "nisi",
+  "version": 32
+}

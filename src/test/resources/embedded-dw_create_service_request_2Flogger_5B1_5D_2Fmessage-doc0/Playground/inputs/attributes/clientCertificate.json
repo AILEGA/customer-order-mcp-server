@@ -1,0 +1,74 @@
+{
+  "basicConstraints": 9,
+  "criticalExtensionOIDs": [
+    "molestie",
+    "Lorem"
+  ],
+  "extendedKeyUsage": [
+    "a",
+    "Pellentesque",
+    "consectetur"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "nisi"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Broderick",
+      "type": 6
+    }
+  ],
+  "issuerDN": {
+    "commonName": "consectetur",
+    "name": "Alona"
+  },
+  "issuerUniqueID": [
+    true,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Curtis"
+  },
+  "keyUsage": [
+    false,
+    false,
+    false
+  ],
+  "name": "Alex",
+  "nonCriticalExtensionOIDs": [
+    "justo",
+    "dui"
+  ],
+  "notAfter": "2024-11-09",
+  "notBefore": "2026-08-10",
+  "publicKey": {
+    "algorithm": "Fusce",
+    "modulus": 98,
+    "params": 74,
+    "publicKey": "Lorem"
+  },
+  "serialNumber": 60,
+  "serialNumberObject": {
+    "serialNumber": 78
+  },
+  "sigAlgName": "dolor",
+  "sigAlgOID": "tempor",
+  "subjectAlternativeNames": [
+    {
+      "name": "Alvina",
+      "type": 38
+    }
+  ],
+  "subjectDN": {
+    "commonName": "tempor",
+    "name": "Alanna"
+  },
+  "subjectX500Principal": {
+    "name": "Alfredia"
+  },
+  "type": "consectetur",
+  "version": 35
+}

@@ -1,0 +1,73 @@
+{
+  "basicConstraints": 56,
+  "criticalExtensionOIDs": [
+    "ut",
+    "felis"
+  ],
+  "extendedKeyUsage": [
+    "aliquam",
+    "dictum"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "pretium"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Agustin",
+      "type": 89
+    }
+  ],
+  "issuerDN": {
+    "commonName": "lorem",
+    "name": "Alanna"
+  },
+  "issuerUniqueID": [
+    false,
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Allena"
+  },
+  "keyUsage": [
+    false,
+    false
+  ],
+  "name": "Christian",
+  "nonCriticalExtensionOIDs": [
+    "ut",
+    "felis"
+  ],
+  "notAfter": "2023-07-02",
+  "notBefore": "2024-01-31",
+  "publicKey": {
+    "algorithm": "Pellentesque",
+    "modulus": 96,
+    "params": 93,
+    "publicKey": "risus"
+  },
+  "serialNumber": 86,
+  "serialNumberObject": {
+    "serialNumber": 53
+  },
+  "sigAlgName": "venenatis",
+  "sigAlgOID": "ipsum",
+  "subjectAlternativeNames": [
+    {
+      "name": "Coy",
+      "type": 53
+    }
+  ],
+  "subjectDN": {
+    "commonName": "pretium",
+    "name": "Aletha"
+  },
+  "subjectX500Principal": {
+    "name": "Damon"
+  },
+  "type": "Lorem",
+  "version": 50
+}

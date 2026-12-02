@@ -1,0 +1,192 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:http="http://www.mulesoft.org/schema/mule/http" xmlns:mcp="http://www.mulesoft.org/schema/mule/mcp" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd  http://www.mulesoft.org/schema/mule/mcp http://www.mulesoft.org/schema/mule/mcp/current/mule-mcp.xsd  http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd">
+    <http:listener-config name="HTTP_Listener_configer-config">
+        <http:listener-connection host="0.0.0.0" port="8081"></http:listener-connection>
+    </http:listener-config>
+    <mcp:server-config name="Customer_Order_MCP_Server" serverName="customer-order-mcp-server" serverVersion="1.0.0">
+        <mcp:streamable-http-server-connection listenerConfig="HTTP_Listener_configer-config"></mcp:streamable-http-server-connection>
+    </mcp:server-config>
+    <http:request-config name="Customer_API_HTTP_Config">
+        <http:request-connection host="customer-order-api-implementation-5pa7ab.5sc6y6-3.usa-e2.cloudhub.io" port="443" protocol="HTTPS"></http:request-connection>
+    </http:request-config>
+    <flow name="name1">
+        <mcp:tool-listener config-ref="Customer_Order_MCP_Server" doc:name="Tool-listener" name="get_customers">
+            <mcp:description><![CDATA[Retrieve the list of all customers from the Customer Management API.]]></mcp:description>
+            <mcp:parameters-schema><![CDATA[{
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}]]></mcp:parameters-schema>
+            <mcp:responses>
+                <mcp:text-tool-response-content text="#[write(payload, &quot;application/json&quot;)]"></mcp:text-tool-response-content>
+            </mcp:responses>
+        </mcp:tool-listener>
+        <http:request config-ref="Customer_API_HTTP_Config" doc:id="ikanbc" doc:name="Request" path="/api/customers"></http:request>
+    </flow>
+
+<!-- 1. GET CUSTOMER BY ID -->
+<flow name="get_customer_by_id">
+    <mcp:tool-listener config-ref="Customer_Order_MCP_Server"
+                       name="get_customer_by_id">
+        <mcp:description>Retrieve a customer using their customer ID.</mcp:description>
+        <mcp:parameters-schema><![CDATA[
+{
+  "type": "object",
+  "properties": {
+    "customer_id": {"type": "integer"}
+  },
+  "required": ["customer_id"],
+  "additionalProperties": false
+}
+        ]]></mcp:parameters-schema>
+        <mcp:responses>
+            <mcp:text-tool-response-content text="#[write(payload, &quot;application/json&quot;)]"/>
+        </mcp:responses>
+    </mcp:tool-listener>
+    <http:request config-ref="Customer_API_HTTP_Config"
+                  method="GET"
+                  path="#['/api/customers/' ++ (payload[('customer_id')] as String)]" doc:name="Request"/>                
+</flow>
+
+<!-- 2. GET ALL ORDERS -->
+<flow name="get_orders">
+    <mcp:tool-listener config-ref="Customer_Order_MCP_Server"
+                       name="get_orders">
+        <mcp:description>Retrieve all customer orders.</mcp:description>
+        <mcp:parameters-schema><![CDATA[
+{
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
+        ]]></mcp:parameters-schema>
+        <mcp:responses>
+            <mcp:text-tool-response-content text="#[write(payload, &quot;application/json&quot;)]"/>
+        </mcp:responses>
+    </mcp:tool-listener>
+    <http:request config-ref="Customer_API_HTTP_Config"
+                  method="GET"
+                  path="/api/orders"/>
+</flow>
+
+<!-- 3. GET ORDER BY ID -->
+<flow name="get_order_by_id">
+    <mcp:tool-listener config-ref="Customer_Order_MCP_Server"
+                       name="get_order_by_id">
+        <mcp:description>Retrieve an order using its order ID.</mcp:description>
+        <mcp:parameters-schema><![CDATA[
+{
+  "type": "object",
+  "properties": {
+    "order_id": {"type": "integer"}
+  },
+  "required": ["order_id"],
+  "additionalProperties": false
+}
+        ]]></mcp:parameters-schema>
+        <mcp:responses>
+            <mcp:text-tool-response-content text="#[write(payload, &quot;application/json&quot;)]"/>
+        </mcp:responses>
+    </mcp:tool-listener>
+<http:request config-ref="Customer_API_HTTP_Config"
+              method="GET"
+              path="#['/api/orders/' ++ (payload[('order_id')] as String)]"
+              doc:name="Request"/></flow>
+
+<!-- 4. CREATE SERVICE REQUEST -->
+<flow name="create_service_request">
+    <mcp:tool-listener config-ref="Customer_Order_MCP_Server"
+                       name="create_service_request">
+        <mcp:description>Create a customer service request.</mcp:description>
+        <mcp:parameters-schema><![CDATA[
+{
+  "type": "object",
+  "properties": {
+    "customer_id": {"type": "integer"},
+    "issue": {"type": "string"},
+    "priority": {
+      "type": "string",
+      "enum": ["Low", "Medium", "High"]
+    }
+  },
+  "required": ["customer_id", "issue", "priority"],
+  "additionalProperties": false
+}
+        ]]></mcp:parameters-schema>
+        <mcp:responses>
+            <mcp:text-tool-response-content text="#[write(payload, &quot;application/json&quot;)]"/>
+        </mcp:responses>
+    </mcp:tool-listener>
+
+    <logger level="INFO"
+        message="#[write(payload, 'application/json')]"
+        doc:name="Log POST Request Body"/>
+
+<http:request config-ref="Customer_API_HTTP_Config"
+              method="POST"
+              path="/api/service-requests"
+              doc:name="Create Service Request">
+
+    <http:body><![CDATA[
+        #[write(payload, "application/json")]
+    ]]></http:body>
+
+</http:request>
+</flow>
+
+<!-- 5. UPDATE ORDER STATUS -->
+
+<flow name="update_order_status">
+
+    <mcp:tool-listener config-ref="Customer_Order_MCP_Server"
+                       name="update_order_status">
+
+        <mcp:description>Update the status of an existing order.</mcp:description>
+
+        <mcp:parameters-schema><![CDATA[
+{
+  "type": "object",
+  "properties": {
+    "order_id": {"type": "integer"},
+    "status": {
+      "type": "string",
+      "enum": ["Processing", "Shipped", "Delivered", "Cancelled"]
+    }
+  },
+  "required": ["order_id", "status"],
+  "additionalProperties": false
+}
+        ]]></mcp:parameters-schema>
+
+        <mcp:responses>
+            <mcp:text-tool-response-content
+                text="#[write(payload, &quot;application/json&quot;)]"/>
+        </mcp:responses>
+
+    </mcp:tool-listener>
+
+    <set-variable variableName="order_id"
+                  value="#[payload[('order_id')]]"/>
+
+    <set-payload value="#[{status: payload[('status')]}]"/>
+
+    <logger level="INFO"
+        message="#[write(payload, 'application/json')]"
+        doc:name="Log PATCH Request Body"/>
+
+    <http:request config-ref="Customer_API_HTTP_Config"
+                  method="PATCH"
+                  path="#['/api/orders/' ++ (vars.order_id as String) ++ '/status']"
+                  doc:name="Update Order Status">
+
+        <http:body><![CDATA[
+            #[write(payload, "application/json")]
+        ]]></http:body>
+
+        <http:headers><![CDATA[
+            #[{'Content-Type': 'application/json'}]
+        ]]></http:headers>
+
+    </http:request>
+
+</flow>
+</mule>

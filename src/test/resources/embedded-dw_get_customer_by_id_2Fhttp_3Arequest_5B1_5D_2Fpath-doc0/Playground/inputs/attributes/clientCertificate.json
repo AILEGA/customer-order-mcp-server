@@ -1,0 +1,75 @@
+{
+  "basicConstraints": 88,
+  "criticalExtensionOIDs": [
+    "venenatis",
+    "Aliquam",
+    "sodales"
+  ],
+  "extendedKeyUsage": [
+    "consectetur",
+    "vitae"
+  ],
+  "extensions": [
+    {
+      "criticality": true,
+      "oid": "ipsum"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Adrian",
+      "type": 43
+    }
+  ],
+  "issuerDN": {
+    "commonName": "ac",
+    "name": "Abe"
+  },
+  "issuerUniqueID": [
+    false,
+    false,
+    false
+  ],
+  "issuerX500Principal": {
+    "name": "Alla"
+  },
+  "keyUsage": [
+    true,
+    false,
+    true
+  ],
+  "name": "Carlo",
+  "nonCriticalExtensionOIDs": [
+    "justo",
+    "Aliquam"
+  ],
+  "notAfter": "2026-05-30",
+  "notBefore": "2024-01-27",
+  "publicKey": {
+    "algorithm": "eget",
+    "modulus": 20,
+    "params": 46,
+    "publicKey": "Nam"
+  },
+  "serialNumber": 22,
+  "serialNumberObject": {
+    "serialNumber": 93
+  },
+  "sigAlgName": "consectetur",
+  "sigAlgOID": "a",
+  "subjectAlternativeNames": [
+    {
+      "name": "Carl",
+      "type": 43
+    }
+  ],
+  "subjectDN": {
+    "commonName": "erat",
+    "name": "Brooks"
+  },
+  "subjectX500Principal": {
+    "name": "Afton"
+  },
+  "type": "tincidunt",
+  "version": 63
+}

@@ -1,0 +1,76 @@
+{
+  "basicConstraints": 44,
+  "criticalExtensionOIDs": [
+    "semper",
+    "viverra",
+    "sodales"
+  ],
+  "extendedKeyUsage": [
+    "In",
+    "pretium",
+    "felis"
+  ],
+  "extensions": [
+    {
+      "criticality": false,
+      "oid": "adipiscing"
+    }
+  ],
+  "issuerAlternativeNames": [
+    {
+      "name": "Adria",
+      "type": 5
+    }
+  ],
+  "issuerDN": {
+    "commonName": "dui",
+    "name": "Ahmed"
+  },
+  "issuerUniqueID": [
+    false,
+    true
+  ],
+  "issuerX500Principal": {
+    "name": "Akiko"
+  },
+  "keyUsage": [
+    true,
+    false,
+    true
+  ],
+  "name": "Alycia",
+  "nonCriticalExtensionOIDs": [
+    "lectus",
+    "dui",
+    "tincidunt"
+  ],
+  "notAfter": "2026-03-27",
+  "notBefore": "2022-11-10",
+  "publicKey": {
+    "algorithm": "consectetur",
+    "modulus": 51,
+    "params": 19,
+    "publicKey": "ipsum"
+  },
+  "serialNumber": 66,
+  "serialNumberObject": {
+    "serialNumber": 77
+  },
+  "sigAlgName": "eros",
+  "sigAlgOID": "sodales",
+  "subjectAlternativeNames": [
+    {
+      "name": "Clair",
+      "type": 63
+    }
+  ],
+  "subjectDN": {
+    "commonName": "sit",
+    "name": "Chris"
+  },
+  "subjectX500Principal": {
+    "name": "Adelaide"
+  },
+  "type": "ac",
+  "version": 57
+}
